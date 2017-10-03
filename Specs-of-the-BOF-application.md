@@ -16,10 +16,10 @@ User management
 
 Backend
 =======
-The admin can enable the different stages:
-* proposal stage
-* voting stage
-* finalising the results
+*  The admin can enable the different stages:
+    * proposal stage
+    * voting stage
+    * finalising the results
 
 * The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
 
