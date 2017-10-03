@@ -16,10 +16,10 @@ User management
 
 Backend
 =======
-* The admin can enable the different stages:
- * proposal stage
- * voting stage
- * finalising the results
+The admin can enable the different stages:
+* proposal stage
+* voting stage
+* finalising the results
 
 * The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
 
@@ -27,9 +27,9 @@ Backend
 
 * The admin can configure the rooms (number of rooms and names) for the BOF sessions, and the number of time slots.
 
-* finalising the results:
- * the admin selects which BOF happens in which room. Or automatically, if the rooms have assigned maximum numbers of people?
- * The algorithm must consider the rooms and the slots, and the votes. It also considers people that voted for one BOF cannot attend another BOF happening at the same time.
+finalising the results:
+* the admin selects which BOF happens in which room. Or automatically, if the rooms have assigned maximum numbers of people?
+* The algorithm must consider the rooms and the slots, and the votes. It also considers people that voted for one BOF cannot attend another BOF happening at the same time.
 
 Frontend
 ========
