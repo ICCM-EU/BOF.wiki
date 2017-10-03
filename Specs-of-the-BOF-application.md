@@ -1,0 +1,53 @@
+General
+=======
+BOF: Birds of a Feather flock together.
+
+A BOF session is a meeting of a group of people during a conference, that are interested to discuss and share knowledge about a certain topic. Nobody comes prepared with a presentation, but it is spontaneous. One person is appointed to be directing the discussion, to make sure it does not wander off.
+
+The idea of this software is to allow first the proposal of topics for BOF sessions, and after that the voting of BOF sessions. In the end there is a limited amount of available slots, some of them happening in parallel.
+
+User management
+===============
+
+* Users can register themselves, using a name and password. They should be told to use a name that is known to help the organisers to approach them.
+* Users can login with their name and password.
+* We should properly hash the password, so that we don't need to say like in the past: Please use a weak password, because we can read them.
+* We need at least one admin user, that can login to the backend.
+
+Backend
+=======
+* The admin can enable the different stages:
+ * proposal stage
+ * voting stage
+ * finalising the results
+
+* The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
+
+* The admin can export the results in a format (CSV) that can easily be imported into Sched, for presentation on the screens during the conference
+
+* The admin can configure the rooms (number of rooms and names) for the BOF sessions, and the number of time slots.
+
+* finalising the results:
+ * the admin selects which BOF happens in which room. Or automatically, if the rooms have assigned maximum numbers of people?
+ * The algorithm must consider the rooms and the slots, and the votes. It also considers people that voted for one BOF cannot attend another BOF happening at the same time.
+
+Frontend
+========
+see user management above:
+* Attendees can register themselves.
+* Attendees can login.
+
+Proposal stage:
+* attendees can create a new BOF topic. It contains a title and a description.
+* attendees can see all the created new BOF topics in a list, so that there are no duplicates.
+
+Voting stage:
+* attendees can give 3 primary votes counting 1 point, and 3 half votes. They can only give one vote for one session.
+* attendees can select if they are available to lead the discussion.
+* attendees can change their vote during this stage.
+* attendees can see how many votes have been cast for the sessions. The sessions should be put in the right order, using the same algorithm that is used when finalizing the results.
+* attendees should see the names of the volunteers for leading the discussion.
+* question: should attendees be able to click on a session and see who voted for it?
+
+Final stage:
+* Voting is closed. Result can be seen, session per slot and per room
