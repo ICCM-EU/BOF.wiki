@@ -27,6 +27,8 @@ Backend
 
 * The admin can configure the rooms (number of rooms and names) for the BOF sessions, and the number of time slots.
 
+* The admin can configure the amount of votes each attendee has: number of full votes, and number of half votes.
+
 finalising the results:
 * the admin selects which BOF happens in which room. Or automatically, if the rooms have assigned maximum numbers of people?
 * The algorithm must consider the rooms and the slots, and the votes. It also considers people that voted for one BOF cannot attend another BOF happening at the same time.
@@ -42,7 +44,7 @@ Proposal stage:
 * attendees can see all the created new BOF topics in a list, so that they will hopefully not create duplicate topics.
 
 Voting stage:
-* attendees can give 3 primary votes counting 1 point, and 3 half votes. They can only give one vote for one session.
+* attendees can give 3 primary votes counting 1 point, and 3 half votes (these numbers should be configured by the admin). They can only give one vote for one session.
 * attendees can select if they are available to lead the discussion.
 * attendees can change their vote during this stage.
 * attendees can see how many votes have been cast for the sessions. The sessions should be put in the right order, using the same algorithm that is used when finalizing the results.
