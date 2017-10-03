@@ -39,7 +39,7 @@ see user management above:
 
 Proposal stage:
 * attendees can create a new BOF topic. It contains a title and a description.
-* attendees can see all the created new BOF topics in a list, so that there are no duplicates.
+* attendees can see all the created new BOF topics in a list, so that they will hopefully not create duplicate topics.
 
 Voting stage:
 * attendees can give 3 primary votes counting 1 point, and 3 half votes. They can only give one vote for one session.
