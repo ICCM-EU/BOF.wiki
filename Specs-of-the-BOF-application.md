@@ -24,8 +24,8 @@ The admin can enable the different stages:
 
 configuration: 
 * The admin can configure the rooms for the BOF sessions: name of the room, maximum seats available
-* The admin can configure the the number of time slots.
-* The admin can configure the amount of votes each attendee has: number of full votes, and number of half votes.
+* The admin can configure the number of time slots.
+* The admin can configure the amount of votes each attendee has: number of full votes, and number of quarter votes (or unlimited quarter votes)
 
 moderation stage:
 * The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
@@ -48,7 +48,7 @@ Proposal stage:
 * attendees can see all the created new BOF topics in a list, so that they will hopefully not create duplicate topics.
 
 Voting stage:
-* attendees can give 3 primary votes counting 1 point, and 3 half votes (these numbers should be configured by the admin). They can only give one vote for one session.
+* attendees can give 3 primary votes counting 1 point, and as many quarter votes as they want. They can only give one vote for one session. If they volunteer to be facilitator, they must give a full vote for that topic.
 * attendees can select if they are available to lead the discussion (volunteer to be the facilitator)
 * attendees can change their vote during this stage.
 * attendees can see how many votes have been cast for the sessions. The sessions should be put in the right order, using the same algorithm that is used when finalizing the results.
