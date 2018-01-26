@@ -80,4 +80,4 @@ Target Platform
 Theming
 =======
 
-* allow theming per conference. configure in the database, or in a configuration file. different colours/logo per conference, eg. ICCM Americas vs ICCM Europe
+* allow theming per conference. configure in the database, or in a configuration file. different colours/logo per conference, eg. ICCM Americas vs ICCM Europe vs ICCM Africa vs ...
