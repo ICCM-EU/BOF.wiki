@@ -4,7 +4,7 @@ BOF: Birds of a Feather flock together.
 
 A BOF session is a meeting of a group of people during a conference, that are interested to discuss and share knowledge about a certain topic. Nobody comes prepared with a presentation, but it is spontaneous. One person is appointed to be directing the discussion, to make sure it does not wander off. This person is called the facilitator.
 
-The idea of this software is to allow first the proposal of topics for BOF sessions, and after that the voting of BOF sessions. In the end there is a limited amount of available slots, some of them happening in parallel.
+The idea of this software is to allow first the nomination of topics for BOF sessions, and after that the voting of BOF sessions. In the end there is a limited amount of available slots, some of them happening in parallel.
 
 User management
 ===============
@@ -23,7 +23,7 @@ configuration:
 * The admin can configure the amount of votes each attendee has: number of full votes, and number of quarter votes (or unlimited quarter votes)
 
 The admin can enable the different stages:
-* A: proposal stage: with end date
+* A: nomination stage: with end date
 * B: moderation stage
 * C: voting stage: with end date
 * D: calculating the results
@@ -32,7 +32,7 @@ The admin can enable the different stages:
 The admin can select the current stage from a drop down, and can define at which time the next stage is automatically enabled. if the time is empty, the stage can only be changed manually.
 
 moderation stage:
-* The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
+* The admin can modify the topics after the nomination stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
 * The admin can set a certain topic to not be part of voting: a slot is reserved for this anyway. eg. the EuroPrep BOF. would still be good to know who wants to attend, to better plan the schedule...
 
 Finalising the results:
@@ -44,9 +44,11 @@ Frontend
 ========
 see user management above:
 * Attendees can register themselves.
-* Attendees can login.
+* Attendees can login/logout.
 
-Proposal stage:
+Attendees should see which timeframes are assigned for Nominations, and Voting
+
+Nomination stage:
 * attendees can create a new BOF topic. It contains a title and a description.
 * someone who has created a topic, is also allowed to edit or delete that topic.
 * attendees can see all the created new BOF topics in a list, so that they will hopefully not create duplicate topics.
