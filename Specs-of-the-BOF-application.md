@@ -11,6 +11,7 @@ User management
 
 * Users can register themselves, using a name and password. They should be told to use a name that is known to help the organisers to approach them.
 * Users can login with their name and password.
+* Users can log out.
 * We should properly hash the password, so that we don't need to say like in the past: Please use a weak password, because we can read them.
 * We need at least one admin user, that can login to the backend.
 
