@@ -49,7 +49,7 @@ Proposal stage:
 
 Voting stage:
 * attendees can give 3 primary votes counting 1 point, and 3 half votes (these numbers should be configured by the admin). They can only give one vote for one session.
-* attendees can select if they are available to lead the discussion.
+* attendees can select if they are available to lead the discussion (volunteer to be the facilitator)
 * attendees can change their vote during this stage.
 * attendees can see how many votes have been cast for the sessions. The sessions should be put in the right order, using the same algorithm that is used when finalizing the results.
 * attendees should see the names of the volunteers for leading the discussion.
