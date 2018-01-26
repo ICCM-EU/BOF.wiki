@@ -16,6 +16,11 @@ User management
 
 Backend
 =======
+configuration: 
+* The admin can configure the rooms for the BOF sessions: name of the room, maximum seats available
+* The admin can configure the number of time slots.
+* The admin can configure the amount of votes each attendee has: number of full votes, and number of quarter votes (or unlimited quarter votes)
+
 The admin can enable the different stages:
 * A: proposal stage: with end date
 * B: moderation stage
@@ -23,11 +28,6 @@ The admin can enable the different stages:
 * D: calculating the results
 * E: presenting the results
 The admin can select the current stage from a drop down, and can define at which time the next stage is automatically enabled. if the time is empty, the stage can only be changed manually.
-
-configuration: 
-* The admin can configure the rooms for the BOF sessions: name of the room, maximum seats available
-* The admin can configure the number of time slots.
-* The admin can configure the amount of votes each attendee has: number of full votes, and number of quarter votes (or unlimited quarter votes)
 
 moderation stage:
 * The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
