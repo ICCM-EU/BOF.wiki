@@ -38,6 +38,7 @@ moderation stage:
 Finalising the results:
 * the admin selects which BOF happens in which room. Or automatically, if the rooms have assigned maximum numbers of people?
 * The algorithm must consider the rooms and the slots, and the votes. It also considers people that voted for one BOF cannot attend another BOF happening at the same time.
+* the admin must be able to alter the time slot and room for a BOF, even if it is initially calculated by the algorithm.
 * The admin can export the results in a format (CSV) that can easily be imported into Sched, for presentation on the screens during the conference
 
 Frontend
