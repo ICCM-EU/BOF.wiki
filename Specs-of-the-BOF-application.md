@@ -62,3 +62,9 @@ Voting stage:
 
 Final stage:
 * Voting is closed. Result can be seen, session per slot and per room
+
+Target Platform
+===============
+
+* Server runs on Ubuntu 16.04 LTS, PHP 7
+* Clients: should test with Chrome, Firefox, Safari, and mobile devices
