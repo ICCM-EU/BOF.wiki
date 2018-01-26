@@ -2,7 +2,7 @@ General
 =======
 BOF: Birds of a Feather flock together.
 
-A BOF session is a meeting of a group of people during a conference, that are interested to discuss and share knowledge about a certain topic. Nobody comes prepared with a presentation, but it is spontaneous. One person is appointed to be directing the discussion, to make sure it does not wander off.
+A BOF session is a meeting of a group of people during a conference, that are interested to discuss and share knowledge about a certain topic. Nobody comes prepared with a presentation, but it is spontaneous. One person is appointed to be directing the discussion, to make sure it does not wander off. This person is called the facilitator.
 
 The idea of this software is to allow first the proposal of topics for BOF sessions, and after that the voting of BOF sessions. In the end there is a limited amount of available slots, some of them happening in parallel.
 
@@ -18,10 +18,11 @@ Backend
 =======
 *  The admin can enable the different stages:
     * proposal stage
+    * moderation stage
     * voting stage
     * finalising the results
 
-* The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
+* moderation: The admin can modify the topics after the proposal stage, to merge obvious duplicates into one BOF topic, to avoid too many topics with little number of votes.
 
 * The admin can export the results in a format (CSV) that can easily be imported into Sched, for presentation on the screens during the conference
 
@@ -41,6 +42,7 @@ see user management above:
 
 Proposal stage:
 * attendees can create a new BOF topic. It contains a title and a description.
+* someone who has created a topic, is also allowed to edit or delete that topic.
 * attendees can see all the created new BOF topics in a list, so that they will hopefully not create duplicate topics.
 
 Voting stage:
