@@ -68,3 +68,8 @@ Target Platform
 
 * Server runs on Ubuntu 16.04 LTS, PHP 7
 * Clients: should test with Chrome, Firefox, Safari, and mobile devices
+
+Theming
+=======
+
+* allow theming per conference. configure in the database, or in a configuration file. different colours/logo per conference, eg. ICCM US vs ICCM Europe
