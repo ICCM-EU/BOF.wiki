@@ -23,7 +23,8 @@ The admin can enable the different stages:
 * finalising the results
 
 configuration: 
-* The admin can configure the rooms (number of rooms and names) for the BOF sessions, and the number of time slots.
+* The admin can configure the rooms for the BOF sessions: name of the room, maximum seats available
+* The admin can configure the the number of time slots.
 * The admin can configure the amount of votes each attendee has: number of full votes, and number of half votes.
 
 moderation stage:
