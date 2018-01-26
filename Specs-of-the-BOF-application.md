@@ -27,6 +27,7 @@ The admin can enable the different stages:
 * C: voting stage: with end date
 * D: calculating the results
 * E: presenting the results
+
 The admin can select the current stage from a drop down, and can define at which time the next stage is automatically enabled. if the time is empty, the stage can only be changed manually.
 
 moderation stage:
