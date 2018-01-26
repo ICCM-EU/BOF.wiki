@@ -74,6 +74,7 @@ Target Platform
 ===============
 
 * Server runs on Ubuntu 16.04 LTS, PHP 7
+* the application must be able to run on a defineable URL with prefix, eg. /iccmbof/
 * Clients: should test with Chrome, Firefox, Safari, and mobile devices
 
 Theming
