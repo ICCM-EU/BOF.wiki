@@ -48,12 +48,17 @@ Proposal stage:
 * attendees can see all the created new BOF topics in a list, so that they will hopefully not create duplicate topics.
 
 Voting stage:
-* attendees can give 3 primary votes counting 1 point, and as many quarter votes as they want. They can only give one vote for one session. If they volunteer to be facilitator, they must give a full vote for that topic.
+* attendees can give 3 primary votes counting 1 point, and as many quarter votes as they want. (numbers defined by the admin)
+* They can only give one vote for one session
+* there should be a counter telling the attendee how many votes are still available
+
 * attendees can select if they are available to lead the discussion (volunteer to be the facilitator)
+* if they volunteer to be facilitator, they must give a full vote for that topic. perhaps make it a single radio button: facilitator (one vote), participate (one vote), alternative (quarter vote), no preference (no vote)
+
 * attendees can change their vote during this stage.
 * attendees can see how many votes have been cast for the sessions. The sessions should be put in the right order, using the same algorithm that is used when finalizing the results.
 * attendees should see the names of the volunteers for leading the discussion.
-* question: should attendees be able to click on a session and see who voted for it?
+* question: should attendees be able to click on a session and see who voted for it? Probably not. We won't do this in the initial version.
 
 Final stage:
 * Voting is closed. Result can be seen, session per slot and per room
