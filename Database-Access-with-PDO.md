@@ -10,3 +10,6 @@ You can access it, by passing the database object to the constructor of the clas
 
 See this commit which illustrates the setup:
 * https://github.com/ICCM-EU/BOF/commit/8a2794245332253f86b6fcfe95d6cf11e2dff1d0
+
+I used this explanation for dependency injection of the database connection:
+* https://stackoverflow.com/a/32393923
