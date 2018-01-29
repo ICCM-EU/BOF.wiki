@@ -6,6 +6,12 @@ A BOF session is a meeting of a group of people during a conference, that are in
 
 The idea of this software is to allow first the nomination of topics for BOF sessions, and after that the voting of BOF sessions. In the end there is a limited amount of available slots, some of them happening in parallel.
 
+Charts
+======
+![Mindmap by Jeff](https://github.com/ICCM-EU/BOF/raw/master/spec/mindmap_edited.jpg)
+
+![flowchart by Jeff](https://raw.githubusercontent.com/ICCM-EU/BOF/master/spec/flowchart_edited.jpg)
+
 User management
 ===============
 
