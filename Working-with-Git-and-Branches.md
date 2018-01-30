@@ -4,6 +4,14 @@ login to the developer server:
 
     ssh <myusername>@dev.bof.iccm.pokorra.de
 
+configure git for you:
+
+    git config --global user.name "Firstname Lastname"
+    git config --global user.email "me@example.org"
+    git config --global credential.helper cache
+    git config --global credential.helper 'cache --timeout=3600'
+    git config --global push.default simple
+
 You clone from your own repo, eg.
 
     git clone https://github.com/<mygithubusername>/BOF.git
